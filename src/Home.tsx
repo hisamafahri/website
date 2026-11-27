@@ -46,10 +46,10 @@ const HomePage = () => {
             className="underline decoration-neutral-300 hover:decoration-neutral-800 underline-offset-4 text-sm"
             target="_blank"
           >
-            Bytehaf
+            Bytehaf labs
           </a>
           <p className="text-neutral-500 text-sm text-right">
-            Live-streaming alias
+            My Software Company
           </p>
         </div>
         <div className="flex items-center justify-between mt-2">
