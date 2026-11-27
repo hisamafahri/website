@@ -18,11 +18,11 @@ const HomePage = () => {
         <h2 className="text-neutral-500 text-sm mt-8">Currently</h2>
         <div className="flex items-center justify-between mt-1">
           <a
-            href="https://buybuy.id"
+            href="https://apipay.id"
             className="underline decoration-neutral-300 hover:decoration-neutral-800 underline-offset-4 text-sm"
             target="_blank"
           >
-            Buybuy
+            Apipay
           </a>
           <p className="text-neutral-500 text-sm text-right">
             Startup (w/ my friend)
