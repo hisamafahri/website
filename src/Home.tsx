@@ -130,6 +130,15 @@ const HomePage = () => {
         </div>
         <div className="flex items-center justify-between mt-2">
           <Link
+            to="/journals/2026-11-22"
+            className="underline decoration-neutral-300 hover:decoration-neutral-800 underline-offset-4 text-sm"
+          >
+            Software Engineering Will Remain
+          </Link>
+          <p className="text-neutral-500 text-sm text-right">Jul 2025</p>
+        </div>
+        <div className="flex items-center justify-between mt-2">
+          <Link
             to="/journals/2025-06-05"
             className="underline decoration-neutral-300 hover:decoration-neutral-800 underline-offset-4 text-sm"
           >
